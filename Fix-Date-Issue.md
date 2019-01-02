@@ -32,12 +32,4 @@ const aMonths = [
     'Dec',
   ];
 
-Within this function, locate this line:
-
-const sMonth = aMonths[date.getUTCMonth()];
-
-and change it to this:
-
-const sMonth = aMonths[date.getUTCMonth() - 1];
-
 And now your Month string should calculate correctly.
